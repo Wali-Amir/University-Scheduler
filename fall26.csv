@@ -1,0 +1,14 @@
+code,title,section,days,time,lab_days,labtime,alternate,threshold
+CS 100,Computational Problem Solving,1,TuTh,14:30-15:20,We,10:30-13:20,2,0
+CS 100,Computational Problem Solving,2,TuTh,09:30-10:20,Mo,09:00-11:50,2,0
+CS 202,Data Structures,1,MoWe,11:00-12:15,None,None,2,0
+CS 202,Data Structures,2,MoWe,08:00-09:15,None,None,2,0
+CS 210,Discrete Mathematics,1,TuTh,10:00-11:50,None,None,2,0
+CS 210,Discrete Mathematics,2,TuTh,08:00-09:50,None,None,2,0
+CS 225,Fundamentals of Computer Systems,1,MoWe,12:30-14:20,None,None,2,0
+CS 225,Fundamentals of Computer Systems,2,MoWe,15:30-17:20,None,None,2,0
+MATH 102,Calculus II,1,MoWe,14:00-15:15,None,None,1,0
+ECON 121,Principles of Macroeconomics,1,TuTh,17:00-18:15,None,None,4,0
+ECON 121,Principles of Macroeconomics,2,MoWe,14:00-15:15,None,None,4,0
+ECON 121,Principles of Macroeconomics,3,MoWe,12:00-13:15,None,None,4,0
+ECON 121,Principles of Macroeconomics,4,TuTh,14:00-15:15,None,None,4,0
